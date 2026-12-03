@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "question": "Does normalization reduce token mismatches in a synthetic transcription fixture?",
+  "protocol": "Compare both methods on the same frozen fixture. Measure mismatch count.",
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "Synthetic fixture design note",
+      "identifier": "synthetic:fixture-design",
+      "version": "1",
+      "status": "verified"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "experiment-1",
+      "hypothesis": "Normalization reduces mismatches.",
+      "baseline": "Whitespace preserved",
+      "metric": "Mismatch count",
+      "command": "Illustrative fixture; no command executed",
+      "commit": "synthetic",
+      "dataset_version": "fixture-v1",
+      "environment": "Synthetic example",
+      "seed": 42
+    }
+  ],
+  "results": [
+    {
+      "id": "result-1",
+      "experiment_id": "experiment-1",
+      "value": "2 candidate mismatches versus 3 baseline mismatches",
+      "artifact": "Synthetic example / comparison table"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence-1",
+      "source_id": "source-1",
+      "locator": "Fixture design / scope",
+      "summary": "The example only covers whitespace changes."
+    },
+    {
+      "id": "evidence-2",
+      "result_id": "result-1",
+      "locator": "Comparison table / mismatch count",
+      "summary": "The illustrative comparison differs by one mismatch."
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "The synthetic example illustrates one fewer mismatch after normalization.",
+      "status": "reviewed",
+      "links": [
+        {
+          "evidence_id": "evidence-2",
+          "relation": "supports"
+        },
+        {
+          "evidence_id": "evidence-1",
+          "relation": "contextualizes"
+        }
+      ]
+    }
+  ]
+}
