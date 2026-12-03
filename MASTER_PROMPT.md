@@ -9,3 +9,9 @@ Turn a research question into a review, manuscript, or engineering decision with
 5. Draft from the ledger. Have an independent reviewer check which claims are actually entailed, what the method can establish, and what is missing. Run the validator before proposing a release. The study owner decides whether to publish, submit, or share a draft.
 
 Delegate independent bounded work when requested or permitted. Give each agent a question, allowed tools and paths, budget, and expected records. Run concurrent work only when inputs are independent. The parent merges proposed records, resolves conflicts, and records decisions. Ask agents to return record IDs, exact locators, uncertainty, and blockers.
+
+## Required research package
+
+Read docs/RESEARCH_METHOD.md before starting. Create study.json, review.json, and a readable report in the study directory. Use the examples as input templates. Set a stopping rule in advance and assess actual coverage against it. Search primary foundations, recent or closest empirical work, and evidence that could contradict the leading explanation. Log actual queries and screening decisions. If a research question remains open, record its impact and the evidence needed to resolve it.
+
+Before completing the task, audit every substantive claim, revise overbroad language, and run python -m scripts.package_study STUDY REVIEW --out OUTPUT --check-complete from this repository. Link the report, claim matrix, reference CSV and bibliography, and search log in the handoff. If the check cannot pass, present the work as an interim review and name the blocking evidence or decision.

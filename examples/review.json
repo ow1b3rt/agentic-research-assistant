@@ -1,0 +1,35 @@
+{
+  "review_type": "targeted",
+  "scope": "Synthetic fixture and one illustrative comparison.",
+  "inclusion": "Fixture design records directly relevant to normalization.",
+  "exclusion": "Unrelated fixtures.",
+  "stopping_rule": "Inspect the complete synthetic fixture catalog.",
+  "coverage_assessment": "The illustrative fixture catalog has one relevant record. This example demonstrates the workflow and has no empirical findings.",
+  "searches": [
+    {
+      "id": "search-1",
+      "date": "2026-12-03",
+      "source": "Synthetic fixture catalog",
+      "query": "Normalization fixture",
+      "limits": "Fixture catalog only",
+      "outcome": "One illustrative design record."
+    }
+  ],
+  "screening": [
+    {
+      "source_id": "source-1",
+      "search_id": "search-1",
+      "decision": "include",
+      "reason": "Defines the illustrative comparison."
+    }
+  ],
+  "audits": [
+    {
+      "claim_id": "claim-1",
+      "reviewer": "Synthetic review example",
+      "verdict": "supported",
+      "rationale": "The fixture comparison differs by one. The claim explicitly limits itself to the example."
+    }
+  ],
+  "gaps": []
+}

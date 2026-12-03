@@ -26,7 +26,7 @@ The validator establishes structure and provenance links. Reviewers still check 
 | Stage | Deliverable | Acceptance evidence |
 | --- | --- | --- |
 | 1. Offline workflow | Prompts, agents, skills, study format, validator | A synthetic result traces from experiment through evidence to claim, and invalid links fail |
-| 2. Literature discovery | One metadata adapter, query and screening log, citation export | Re-running an archived query fixture produces stable IDs and exports only verified sources |
+| 2. Research package and discovery | Local query and screening log, claim matrix, reference CSV, and BibTeX export are implemented. A metadata adapter is planned. | The package excludes screened-out references from BibTeX. A future adapter should retain stable IDs when replaying archived queries. |
 | 3. Engineering runs | Preregistered manifest, explicit runner, artifact hashing, baseline comparison | An offline fixture replays from a pinned commit and dataset and reports failures alongside results |
 | 4. Paper pipeline | Markdown or Quarto draft, claim audit report, bibliography and render | A held-out example renders with valid citations and a reviewer traces every substantive conclusion |
 | 5. Evaluation | Compare one coordinator with scoped delegation on the same tasks | Report unsupported-claim rate, citation validity, reproducibility, wall time, and cost |

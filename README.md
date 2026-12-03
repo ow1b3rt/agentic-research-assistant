@@ -15,4 +15,10 @@ Open this directory in Codex and say “Read MASTER_PROMPT.md and start a study 
 - [Design and roadmap](docs/DESIGN.md) for the architecture, model, and implementation stages
 - [Agents](.codex/agents) and [skills](.agents/skills) for Codex workflows
 
-The starter validates evidence links and review state locally. Live source connectors, experiment execution, citation export, and manuscript rendering are roadmap items.
+The starter validates evidence links and review state locally. Live source connectors, experiment execution, and manuscript rendering are roadmap items.
+
+## Build the research package
+
+    python -m scripts.package_study examples/study.json examples/review.json --out artifacts/example --check-complete
+
+For a real study, start from the [research method](docs/RESEARCH_METHOD.md), write a report, and keep the evidence ledger and review log beside it. The command generates Markdown and CSV claim matrices, a references CSV and BibTeX bibliography, and search and screening logs. Run it with completion checking before calling a review finished. See the example JSON files for the input format.
